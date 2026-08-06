@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.login-page {
+    background: #3480b4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.login-btn {
+    display: block;
+    padding: 12px;
+    margin: 15px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+}
+
+.user { background: #28B463; }
+.volunteer { background: #F39C12; }
+.admin { background: #C0392B; }
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #2C3E50;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 12px;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    background: #34495E;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
